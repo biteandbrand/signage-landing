@@ -19,6 +19,16 @@
       "source": "/funeral",
       "destination": "/funeral.html",
       "permanent": false
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html",
+      "permanent": false
+    },
+    {
+      "source": "/setup",
+      "destination": "/setup.html",
+      "permanent": false
     }
   ]
 }
